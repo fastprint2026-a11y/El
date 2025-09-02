@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>Binance Futures - PRO Analisis</title>
+<link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>Analisa PRO Binance Futures (USDT)</h1>
+      <p class="muted">Menampilkan Top 50 (berdasarkan quote volume) dengan indikator EMA, RSI, MACD, Bollinger, Fibonacci, Golden Cross.</p>
+      <div class="controls">
+        <button id="refreshBtn">Refresh Sekarang</button>
+        <label>Timeframe:
+          <select id="tfSelect">
+            <option value="1m">1m</option>
+            <option value="5m">5m</option>
+            <option value="15m" selected>15m</option>
+            <option value="1h">1h</option>
+          </select>
+        </label>
+      </div>
+    </header>
+
+    <main>
+      <table id="table">
+        <thead>
+          <tr>
+            <th>#</th>
+            <th>Symbol</th>
+            <th>Harga</th>
+            <th>Perubahan 24h</th>
+            <th>Signal</th>
+            <th>Alasan / Indikator</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+
+      <div id="log" class="muted"></div>
+    </main>
+
+    <footer>
+      <small>Versi demo — analisa untuk referensi. Untuk eksekusi trading butuh backend & keamanan.</small>
+    </footer>
+  </div>
+<script src="app.js"></script>
+</body>
+</html>
